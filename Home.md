@@ -10,5 +10,5 @@ Actualmente estamos en la fase de diseño de la aplicacion y diseño de la base 
 | ----------- | ----------- |
 |  Frontend   | Vue.js      |
 |  Backend    | Node.js     |
-|  Database   | PostgresSQL |
+|  Database   | PostgreSQL |
 
