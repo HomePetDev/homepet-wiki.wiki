@@ -1,7 +1,7 @@
 # Bienvenidos a la wiki de Home Pet App
 _Aqui encontraras toda la informacion acerca de la aplicacion_
 
-Actualmente estamos en la fase de diseño de la aplicacion y diseño de la base de datos. Para comenzar a contribuir en el desarrollo de la aplicacion leer los (Lineamientos de Contribucion)[https://github.com/HomePetDev/homepet-wiki/wiki/Lineamientos-de-Contribucion]
+Actualmente estamos en la fase de diseño de la aplicacion y diseño de la base de datos. Para comenzar a contribuir en el desarrollo de la aplicacion leer los [Lineamientos de Contribucion](https://github.com/HomePetDev/homepet-wiki/wiki/Lineamientos-de-Contribucion)
 
 ***
 # Tecnologias de desarrollo
